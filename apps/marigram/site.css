@@ -84,7 +84,10 @@ section{padding:clamp(4rem,10vw,8.5rem) 0}
 .sky-band h2{font-size:clamp(2.2rem,5.5vw + .5rem,4.5rem);max-width:16ch}
 .sky-band p{font-size:1.25rem;max-width:40ch;opacity:.9}
 .sky-chips{list-style:none;display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
-.chip{padding:.55rem 1rem;border-radius:999px;background:rgb(11 21 48 / .45);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);font-size:.95rem;border:1px solid rgb(255 255 255 / .18)}
+.sky-phone{position:relative}.sky-phone .sky-shot{display:block}.sky-phone .sky-shot+.sky-shot{position:absolute;inset:9px;opacity:0;pointer-events:none}.sky-phone .sky-shot.is-on{opacity:1}.sky-phone .sky-shot img{height:100%}
+.chip{font:inherit;color:inherit;cursor:pointer;min-height:44px;padding:.55rem 1rem;border-radius:999px;background:rgb(11 21 48 / .45);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);font-size:.95rem;border:1px solid rgb(255 255 255 / .18)}
+.chip[aria-pressed="true"]{background:#fff;color:#0b1530;border-color:#fff}.chip:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.sky-phone .sky-shot{transition:opacity .6s ease}.chip{transition:background .2s,color .2s}}
 @media (prefers-reduced-transparency:reduce){.chip{background:#2a2f55;backdrop-filter:none}}
 
 .twoup{display:grid;gap:3rem}

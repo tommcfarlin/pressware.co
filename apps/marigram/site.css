@@ -115,7 +115,7 @@ section{padding:clamp(4rem,10vw,8.5rem) 0}
 .promise{margin-top:2.5rem;font-size:1.2rem;font-weight:600}
 
 .final{background:linear-gradient(180deg,#0B1530,#16264F);color:#F4F7FB;text-align:center}
-.final img{width:96px;height:96px;border-radius:22px;margin:0 auto 1.5rem}
+.final .wrap>img{width:96px;height:96px;border-radius:22px;margin:0 auto 1.5rem}
 .final h2{font-size:clamp(2.2rem,5vw + .5rem,4rem)}
 .final .cta-row{justify-content:center}
 .final .note{margin-top:1rem}

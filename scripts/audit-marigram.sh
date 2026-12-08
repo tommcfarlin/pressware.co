@@ -10,8 +10,8 @@ import os, re, sys
 site = sys.argv[1]
 required = ["index.html", "site.css", "curve-math.js", "curve.js", "curve-math.test.mjs",
             "privacy.html", "terms.html", "support.html",
-            "img/og.png", "img/icon.svg", "img/icon-180.png"]
-allowed_hosts = {"apps.apple.com", "developer.apple.com", "weatherkit.apple.com", "pressware.co"}
+            "img/og.png", "img/icon.svg", "img/icon-180.png", "img/app-store-badge.svg"]
+allowed_hosts = {"apps.apple.com", "developer.apple.com", "weatherkit.apple.com", "www.apple.com", "www.noaa.gov", "docs.github.com", "pressware.co"}
 problems, todos = [], []
 
 for name in required:

@@ -37,8 +37,8 @@ h1,h2,h3{text-wrap:balance;letter-spacing:-.02em;line-height:1.05}
 .hero h1{font-size:clamp(2.6rem,7vw + 1rem,5.75rem);font-weight:700;max-width:14ch}
 .hero .sub{font-size:clamp(1.1rem,1.4vw + .8rem,1.5rem);opacity:.82;max-width:34ch;margin:1.25rem 0 0}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem;margin-top:1.75rem}
-.badge{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding-block:.4rem;min-width:144px;padding:0 1rem;border-radius:10px;background:#000;border:1px solid rgb(255 255 255 / .55);font-size:.78rem;line-height:1.1;text-align:center;color:#fff}
-.badge small{display:block;font-size:.6rem;opacity:.8}
+.badge{display:inline-block;line-height:0;border-radius:10px}
+.badge img{width:160px;height:auto}
 .note{font-size:.9rem;opacity:.7}
 
 @media(min-width:1000px){

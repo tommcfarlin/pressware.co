@@ -81,20 +81,22 @@ export function initCurve(root, now) {
     if (!dragging) return;
     dragging = false;
     if (reduceMotion) {
-      show(now);
+      show(localHour());
       return;
     }
+    const target = localHour();
     const from = current;
     const start = performance.now();
     const step = (stamp) => {
       const f = Math.min(1, (stamp - start) / RELEASE_MS);
-      show(releaseTime(from, now, f));
+      show(releaseTime(from, target, f));
       if (f < 1) frame = requestAnimationFrame(step);
     };
     frame = requestAnimationFrame(step);
   }
 
   svg.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0 || !event.isPrimary) return;
     dragging = true;
     cancelAnimationFrame(frame);
     svg.setPointerCapture(event.pointerId);
@@ -106,30 +108,32 @@ export function initCurve(root, now) {
   });
   svg.addEventListener("pointerup", release);
   svg.addEventListener("pointercancel", release);
+  svg.addEventListener("lostpointercapture", release);
 
   svg.addEventListener("keydown", (event) => {
     const step = event.shiftKey ? 3 : 0.5;
-    const moves = { ArrowRight: step, ArrowUp: step, ArrowLeft: -step, ArrowDown: -step };
+    const moves = { ArrowRight: step, ArrowUp: step, ArrowLeft: -step, ArrowDown: -step, PageUp: 3, PageDown: -3 };
     if (event.key in moves) {
       show(current + moves[event.key]);
       root.classList.add("scrubbed");
       event.preventDefault();
-    } else if (event.key === "Home") {
-      show(0);
-      event.preventDefault();
-    } else if (event.key === "End") {
-      show(24);
+    } else if (event.key === "Home" || event.key === "End") {
+      show(event.key === "Home" ? 0 : 24);
+      root.classList.add("scrubbed");
       event.preventDefault();
     } else if (event.key === "Escape") {
-      show(now);
+      show(localHour());
+      root.classList.remove("scrubbed");
     }
   });
 
   show(now);
 }
 
-const root = document.querySelector(".scrubber");
-if (root) {
+function localHour() {
   const date = new Date();
-  initCurve(root, date.getHours() + date.getMinutes() / 60);
+  return date.getHours() + date.getMinutes() / 60;
 }
+
+const root = document.querySelector(".scrubber");
+if (root) initCurve(root, localHour());

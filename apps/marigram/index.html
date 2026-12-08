@@ -121,12 +121,40 @@
     <div class="wrap">
       <h2>A sky that matches your coast.</h2>
       <p>Clouds, rain, fog, stars and the moon, drawn live behind the tide. It calms down for Reduce Motion and Low Power Mode.</p>
-      <div class="phone"><picture>
-          <source type="image/avif" srcset="img/sky-660.avif 660w, img/sky-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
-          <source type="image/webp" srcset="img/sky-660.webp 660w, img/sky-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
-          <img src="img/sky-660.jpg" srcset="img/sky-660.jpg 660w, img/sky-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with a purple and orange sky and the moon." width="660" height="1434" loading="lazy" decoding="async">
-        </picture></div>
-      <ul class="sky-chips" aria-label="Weather it draws"><li class="chip">Clear</li><li class="chip">Cloudy</li><li class="chip">Rain</li><li class="chip">Snow</li><li class="chip">Fog</li><li class="chip">Thunder</li></ul>
+      <div class="phone sky-phone">
+        <picture class="sky-shot is-on" data-sky="clear">
+          <source type="image/avif" srcset="img/sky-clear-660.avif 660w, img/sky-clear-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <source type="image/webp" srcset="img/sky-clear-660.webp 660w, img/sky-clear-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <img src="img/sky-clear-660.jpg" srcset="img/sky-clear-660.jpg 660w, img/sky-clear-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with a clear sky behind the tide curve." width="660" height="1434" decoding="async">
+        </picture>
+        <picture class="sky-shot" data-sky="cloudy" aria-hidden="true">
+          <source type="image/avif" srcset="img/sky-cloudy-660.avif 660w, img/sky-cloudy-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <source type="image/webp" srcset="img/sky-cloudy-660.webp 660w, img/sky-cloudy-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <img src="img/sky-cloudy-660.jpg" srcset="img/sky-cloudy-660.jpg 660w, img/sky-cloudy-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with drifting clouds behind the tide curve." width="660" height="1434" loading="lazy" decoding="async">
+        </picture>
+        <picture class="sky-shot" data-sky="rain" aria-hidden="true">
+          <source type="image/avif" srcset="img/sky-rain-660.avif 660w, img/sky-rain-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <source type="image/webp" srcset="img/sky-rain-660.webp 660w, img/sky-rain-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <img src="img/sky-rain-660.jpg" srcset="img/sky-rain-660.jpg 660w, img/sky-rain-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with falling rain behind the tide curve." width="660" height="1434" loading="lazy" decoding="async">
+        </picture>
+        <picture class="sky-shot" data-sky="snow" aria-hidden="true">
+          <source type="image/avif" srcset="img/sky-snow-660.avif 660w, img/sky-snow-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <source type="image/webp" srcset="img/sky-snow-660.webp 660w, img/sky-snow-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <img src="img/sky-snow-660.jpg" srcset="img/sky-snow-660.jpg 660w, img/sky-snow-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with falling snow behind the tide curve." width="660" height="1434" loading="lazy" decoding="async">
+        </picture>
+        <picture class="sky-shot" data-sky="fog" aria-hidden="true">
+          <source type="image/avif" srcset="img/sky-fog-660.avif 660w, img/sky-fog-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <source type="image/webp" srcset="img/sky-fog-660.webp 660w, img/sky-fog-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <img src="img/sky-fog-660.jpg" srcset="img/sky-fog-660.jpg 660w, img/sky-fog-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with banks of fog behind the tide curve." width="660" height="1434" loading="lazy" decoding="async">
+        </picture>
+        <picture class="sky-shot" data-sky="thunder" aria-hidden="true">
+          <source type="image/avif" srcset="img/sky-thunder-660.avif 660w, img/sky-thunder-1320.avif 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <source type="image/webp" srcset="img/sky-thunder-660.webp 660w, img/sky-thunder-1320.webp 1320w" sizes="(min-width: 860px) 320px, 78vw">
+          <img src="img/sky-thunder-660.jpg" srcset="img/sky-thunder-660.jpg 660w, img/sky-thunder-1320.jpg 1320w" sizes="(min-width: 860px) 320px, 78vw" alt="Marigram at dusk with a storm sky and heavy rain behind the tide curve." width="660" height="1434" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <ul class="sky-chips" aria-label="Choose a sky"><li><button type="button" class="chip" data-sky="clear" aria-pressed="true">Clear</button></li><li><button type="button" class="chip" data-sky="cloudy" aria-pressed="false">Cloudy</button></li><li><button type="button" class="chip" data-sky="rain" aria-pressed="false">Rain</button></li><li><button type="button" class="chip" data-sky="snow" aria-pressed="false">Snow</button></li><li><button type="button" class="chip" data-sky="fog" aria-pressed="false">Fog</button></li><li><button type="button" class="chip" data-sky="thunder" aria-pressed="false">Thunder</button></li></ul>
+      <noscript><style>.sky-chips{display:none}</style></noscript>
     </div>
   </section>
 
@@ -204,5 +232,6 @@
 </footer>
 
 <script type="module" src="curve.js"></script>
+<script type="module" src="sky.js"></script>
 </body>
 </html>

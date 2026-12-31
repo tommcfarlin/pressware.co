@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Can’t I Close the Drawer? – Drawer</title>
+    <meta name="description" content="Drawer won’t close when the menu bar is too full, usually beside the notch. Here’s why, and how to make room.">
+    <meta name="theme-color" content="#fbfbfd">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23D1D1D6'/><stop offset='1' stop-color='%238E8E93'/></linearGradient></defs><rect width='24' height='24' rx='5' fill='url(%23g)'/><g transform='translate(4 4) scale(.6667)'><path d='M20.54 5.23l-1.39-1.68C18.88 3.21 18.47 3 18 3H6c-.47 0-.88.21-1.16.55L3.46 5.23C3.17 5.57 3 6.02 3 6.5V19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6.5c0-.48-.17-.93-.46-1.27zM12 17.5L6.5 12H10v-2h4v2h3.5L12 17.5zM5.12 5l.81-1h12l.94 1H5.12z' fill='%231c1c1e'/></g></svg>">
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <header class="bar">
+        <div class="wrap">
+            <a class="brand" href="./">Drawer</a>
+            <span class="spacer"></span>
+            <a class="barlink" href="privacy.html">Privacy</a>
+            <a class="barlink strong" href="https://github.com/tommcfarlin/drawer/releases/latest/download/Drawer.dmg">Download</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="doc-head">
+            <div class="wrap">
+                <p class="eyebrow">Drawer for Mac</p>
+                <h1>Why can’t I close the drawer?</h1>
+            </div>
+        </section>
+
+        <section class="doc" aria-labelledby="short">
+            <div class="panel">
+                <h2 id="short">The short version.</h2>
+                <p class="lead">Your menu bar is too full, so Drawer left the drawer open. Nothing is lost.</p>
+                <div class="row"><span>What you saw</span><b>“Not Enough Room in the Menu Bar”</b></div>
+                <div class="row"><span>Why</span><b>Icons are stacked on top of each other beside the notch</b></div>
+                <div class="row"><span>What to do</span><b>Quit a few apps, then close the drawer again</b></div>
+                <div class="row"><span>Is anything lost?</span><b>No. Your drawer is exactly as you left it</b></div>
+            </div>
+        </section>
+
+        <article class="doc body">
+            <h2>What’s going on</h2>
+            <p>On a Mac with a notch, menu bar icons only get the part of the menu bar to the right of the notch. When there are more icons than fit, macOS piles the extras on top of each other at the left edge of that space. That can include Drawer’s own <b>[</b> and <b>]</b>.</p>
+            <p>Drawer finds the icons in your drawer by looking at what sits between <b>[</b> and <b>]</b>. If one of them is buried under another icon, Drawer can’t tell what’s inside. Closing anyway would hide only some of your icons, so it waits until there’s room.</p>
+            <p>Drawer can’t tell you which icons are stacked, because macOS doesn’t say.</p>
+
+            <h2>How to make room</h2>
+            <ol>
+                <li><b>Quit apps you don’t need.</b> Each menu bar app you quit frees a little space. A few is usually enough.</li>
+                <li><b>Turn off icons you don’t use.</b> In System Settings › Control Center you can hide some of Apple’s own menu bar icons.</li>
+                <li><b>Give the display more room.</b> In System Settings › Displays, choose a scaled resolution with more space for your built-in display.</li>
+                <li><b>Use an external display.</b> Its menu bar has no notch and is usually much wider.</li>
+            </ol>
+            <p>Then click Drawer’s icon to close the drawer again.</p>
+
+            <h2>Why can’t I just drag icons into the drawer?</h2>
+            <p>You can, but it won’t help here. While the drawer is open, the icons inside it still take up room. They only stop taking room once the drawer closes, and that’s the step Drawer is waiting on.</p>
+
+            <h2>Will this keep happening?</h2>
+            <p>Only while the menu bar is this full. Once there’s room, Drawer closes as usual and remembers which apps are in your drawer.</p>
+
+            <h2>Still stuck?</h2>
+            <p>Email <a href="mailto:support@pressware.co">support@pressware.co</a> and tell us your macOS version and how many menu bar icons you have.</p>
+        </article>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>&copy; 2026 <a href="/">Pressware, LLC</a> · <a href="https://tommcfarlin.com">Tom McFarlin</a></span>
+            <nav aria-label="Legal">
+                <a href="./">Drawer</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="mailto:support@pressware.co">Contact</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

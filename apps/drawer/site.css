@@ -364,7 +364,7 @@ button.mb:focus-visible { outline-offset: -2px; }
 
 .doc p, .doc li { font-size: 17px; line-height: 1.6; color: var(--ink-2); }
 .doc p { margin: 0 0 14px; }
-.doc ul { margin: 0 0 14px; padding-left: 22px; }
+.doc ul, .doc ol { margin: 0 0 14px; padding-left: 22px; }
 .doc li { margin: 0 0 8px; }
 .doc b { color: var(--ink); font-weight: 600; }
 
